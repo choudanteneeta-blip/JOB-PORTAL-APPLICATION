@@ -1,0 +1,239 @@
+{
+  "users": [
+    {
+      "id": "e24c",
+      "name": "Ram",
+      "email": "ram@gmail.com",
+      "password": "1234",
+      "mobileNo": "1234567890",
+      "gender": "male",
+      "role": "hiring",
+      "dob": "2026-06-03"
+    },
+    {
+      "id": "af95",
+      "name": "Sumesh ",
+      "email": "sumesh@gmail.com",
+      "password": "1234",
+      "mobileNo": "0123456789",
+      "gender": "male",
+      "role": "hiring",
+      "dob": "2026-06-01"
+    },
+    {
+      "id": "6f41",
+      "name": "Neeta Choudante",
+      "email": "neeta@gmail.com",
+      "password": "1234",
+      "mobileNo": "07387945729",
+      "gender": "female",
+      "role": "jobseeker",
+      "dob": "2026-06-03",
+      "connections": []
+    }
+  ],
+  "jobPosts": [
+    {
+      "id": "3a2f",
+      "title": "frontend developer",
+      "description": "strong knowedge",
+      "experience": "freshar",
+      "skills": "html css js react js",
+      "company_name": "tcs",
+      "salary": "40 k",
+      "location": "hyd",
+      "userId": null
+    },
+    {
+      "id": "8f66",
+      "title": "frontend developer",
+      "description": "strong knowedge",
+      "experience": "freshar",
+      "skills": "html css js react js",
+      "company_name": "tcs",
+      "salary": "40 k",
+      "location": "hyd",
+      "userId": null
+    },
+    {
+      "id": "168b",
+      "title": "frontend developer",
+      "description": "strong knowedge",
+      "experience": "freshar",
+      "skills": "html css js react js",
+      "company_name": "tcs",
+      "salary": "40 k",
+      "location": "hyd",
+      "userId": null
+    },
+    {
+      "id": "2de5",
+      "title": "frontend developer",
+      "description": "strong knowedge",
+      "experience": "freshar",
+      "skills": "html css js react js",
+      "company_name": "tcs",
+      "salary": "40 k",
+      "location": "hyd",
+      "userId": null
+    },
+    {
+      "id": "365f",
+      "title": "frontend developer",
+      "description": "strong knowedge",
+      "experience": "freshar",
+      "skills": "html css js react js",
+      "company_name": "tcs",
+      "salary": "40 k",
+      "location": "hyd",
+      "userId": null
+    },
+    {
+      "id": "fdc4",
+      "title": "frontend developer",
+      "description": "strong knowedge",
+      "experience": "freshar",
+      "skills": "html css js react js",
+      "company_name": "tcs",
+      "salary": "40 k",
+      "location": "hyd",
+      "userId": null
+    },
+    {
+      "id": "c049",
+      "title": "frontend developer",
+      "description": "strong knowedge",
+      "experience": "freshar",
+      "skills": "html css js react js",
+      "company_name": "tcs",
+      "salary": "40 k",
+      "location": "hyd",
+      "userId": null
+    },
+    {
+      "id": "90a9",
+      "title": "frontend developer",
+      "description": "strong knowedge",
+      "experience": "freshar",
+      "skills": "html css js react js",
+      "company_name": "tcs",
+      "salary": "40 k",
+      "location": "hyd",
+      "userId": null
+    },
+    {
+      "id": "b087",
+      "title": "frontend developer",
+      "description": "strong knowedge",
+      "experience": "freshar",
+      "skills": "html css js react js",
+      "company_name": "tcs",
+      "salary": "40 k",
+      "location": "hyd",
+      "userId": null
+    },
+    {
+      "id": "b976",
+      "title": "frontend developer",
+      "description": "strong knowedge",
+      "experience": "freshar",
+      "skills": "html css js react js",
+      "company_name": "tcs",
+      "salary": "40 k",
+      "location": "hyd",
+      "userId": null
+    },
+    {
+      "id": "6199",
+      "title": "Web Developer",
+      "description": "mmac nolkcds",
+      "experience": "freshar",
+      "skills": "html css js react js",
+      "company_name": "Google",
+      "salary": "35 lpa",
+      "location": "pune",
+      "userId": null
+    },
+    {
+      "id": "d34c",
+      "title": "Web Developer",
+      "description": "mmac nolkcds",
+      "experience": "freshar",
+      "skills": "html css js react js",
+      "company_name": "Google",
+      "salary": "35 lpa",
+      "location": "pune",
+      "userId": null
+    },
+    {
+      "id": "807d",
+      "title": "Full Stack Developer",
+      "description": "Need Flexible for any language and domain",
+      "experience": "2 year",
+      "skills": "html css js react js, java adv java core java, aws, spring boot, etc",
+      "company_name": "Wipro",
+      "salary": "50 lpa",
+      "location": "pune",
+      "userId": "e24c"
+    },
+    {
+      "id": "2f15",
+      "title": "Backend Developer",
+      "description": "Framework is Advantage",
+      "experience": "Freshar",
+      "skills": "Any Backend Language",
+      "company_name": "Infosys",
+      "salary": "6 lpa",
+      "location": "hyd",
+      "userId": "af95"
+    },
+    {
+      "id": "b2de",
+      "title": "developer",
+      "description": "any language strong know",
+      "experience": "1",
+      "skills": "any language",
+      "company_name": "microsoft",
+      "salary": "40 lpa",
+      "location": "rotate",
+      "userId": "6f41"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "077a",
+      "jobId": "3a2f",
+      "company_name": "tcs",
+      "role": "frontend developer",
+      "userId": "6f41"
+    },
+    {
+      "id": "1f97",
+      "jobId": "6199",
+      "company_name": "Google",
+      "role": "Web Developer",
+      "userId": "6f41"
+    },
+    {
+      "id": "17c0",
+      "jobId": "3a2f",
+      "company_name": "tcs",
+      "role": "frontend developer",
+      "userId": "af95"
+    },
+    {
+      "id": "20c5",
+      "jobId": "3a2f",
+      "company_name": "tcs",
+      "role": "frontend developer",
+      "userId": "6f41"
+    },
+    {
+      "id": "90b2",
+      "jobId": "3a2f",
+      "company_name": "tcs",
+      "role": "frontend developer",
+      "userId": "6f41"
+    }
+  ]
+}
