@@ -30,6 +30,17 @@
       "role": "jobseeker",
       "dob": "2026-06-03",
       "connections": []
+    },
+    {
+      "id": "405e",
+      "name": "sanket birdar",
+      "email": "sanket@gmail.com",
+      "password": "1234",
+      "mobileNo": "1234568524",
+      "gender": "male",
+      "role": "hiring",
+      "dob": "2026-06-03",
+      "connections": []
     }
   ],
   "jobPosts": [
@@ -234,6 +245,13 @@
       "company_name": "tcs",
       "role": "frontend developer",
       "userId": "6f41"
+    },
+    {
+      "id": "9f67",
+      "jobId": "2f15",
+      "company_name": "Infosys",
+      "role": "Backend Developer",
+      "userId": "405e"
     }
   ]
 }
